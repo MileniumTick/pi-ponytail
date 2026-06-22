@@ -1,0 +1,31 @@
+{
+  "name": "pi-ponytail",
+  "version": "1.0.0",
+  "description": "Ponytail mode for pi — forces the laziest solution that works. YAGNI, stdlib first, minimal code. Pair with pi-caveman.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "ponytail",
+    "yagni",
+    "minimal"
+  ],
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USER/pi-ponytail.git"
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/ponytail.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
